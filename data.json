@@ -148,8 +148,10 @@
     {
       "id": "tourisme-en-train",
       "title": "Tourisme en train : analyse des déplacements touristiques en France",
-      "context": "Projet Open Data – Groupe 6 (ENSAR)",
-      "tools": "Données Open Data, analyse exploratoire et comparaison de destinations",
+      "context": "Projet Open Data en partenariat avec l’association Latitudes – Groupe 6 (ENSAR)",
+      "start": "10/2026",
+      "end": "05/2027",
+      "tools": "Données Open Data, analyse exploratoire et comparaison de destinations, Python, R, Excel",
       "link": "",
       "bullets": [
         "Analyse des déplacements touristiques effectués en train en France à partir de données ouvertes.",
@@ -159,20 +161,7 @@
       ],
       "description": "Projet d’analyse de données ouvertes consacré au tourisme ferroviaire en France. L’objectif est d’étudier les destinations accessibles en train, les flux de voyageurs et les variations de fréquentation au cours de l’année."
     },
-    {
-      "id": "etude-developpement-durable-latitudes",
-      "title": "Étude du développement durable d’une entreprise",
-      "context": "Projet en partenariat avec l’association Latitudes – ENSAR",
-      "start": "10/2026",
-      "end": "05/2027",
-      "tools": "À préciser",
-      "link": "",
-      "bullets": [
-        "Participation à une étude consacrée à la prise en compte du développement durable au sein d’une entreprise.",
-        "Travail mené dans le cadre d’un accompagnement avec l’association Latitudes."
-      ],
-      "description": "Projet collectif mené d’octobre 2026 à mai 2027 avec l’association Latitudes, autour de l’étude de la démarche de développement durable d’une entreprise."
-    },
+    
     {
       "id": "ingenieuses-exploratrices",
       "title": "Ingénieuses Exploratrices",
